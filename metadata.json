@@ -1,0 +1,8 @@
+{
+  "name": "Prosperitas - Mentor Financeiro de Elite",
+  "description": "Um ecossistema educacional de elite para domínio financeiro, investimentos e mentalidade milionária, utilizando IA para mentoria personalizada.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
